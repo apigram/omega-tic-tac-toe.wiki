@@ -11,6 +11,7 @@ This Tic-Tac-Toe bot is built using the built-from-scratch C++ Omega Neural Netw
 # Installation
 
 This bot operates as a web service using the open-source proxygen HTTP server. To install:
+
 1. Install proxygen and its dependencies.
 2. Download the most recent release from the Releases tab.
 3. Unzip the archive into the proxygen/HTTPServer directory.
