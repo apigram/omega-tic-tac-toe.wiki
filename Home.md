@@ -23,4 +23,5 @@ NOTE: To use with Merknera, this bot must first be registered. Obtain a session 
 
 * Integration of the Omega Intelligence Framework
     * Machine Learning
+
 (This is a work-in-progress. More details to be added later in development).
