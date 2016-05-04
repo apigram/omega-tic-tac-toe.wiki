@@ -20,4 +20,6 @@ This bot operates using libjson-rpc-cpp to accept JSON-RPC requests from a Merkn
 NOTE: To use with Merknera, this bot must first be registered. Obtain a session token which can be entered into the program at the start.
 
 # Futures
+
+* Machine Learning algorithms
 (This is a work-in-progress. More details to be added later in development).
